@@ -1,0 +1,60 @@
+.container{
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "banner"
+    "title"
+    "featuredProducts"
+    "TitleBrands"
+    "brands"
+    "advantage" 
+    "videos"
+    "footer";
+    grid-gap: 0.2rem;
+}
+
+/* Contáctanos */
+
+
+.about form{
+  padding: 10px 15px;
+  width: 280px;
+}
+
+form h2{
+  font-size: 25px;
+}
+
+form label{
+  margin-bottom: 10px;
+}
+
+form input, textarea{
+  padding: 8px 10px;
+  border-radius: 25px;
+  margin-bottom: 10px;
+}
+
+form .form-txt{
+  margin-bottom: 12px;
+}
+
+.btn{
+  font-size: 14px;
+}
+
+#advantage{
+  padding: 0.8rem;
+}
+
+#advantage .advantageProducts{
+    height: 180px;
+    width: auto;
+}
+
+#advantage div:nth-child(2){
+    display: inline-block;
+}
+
+.video-container iframe {
+    height: 200px;
+}

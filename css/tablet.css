@@ -1,0 +1,148 @@
+
+
+.menu{
+    position: fixed;
+    height: 100%;
+    width: 320px;
+    left: -100%;
+    top: 0;
+    padding: 20px;
+    background-color: var(--side-nav);
+    z-index: 100;
+    transition: all 0.4s ease;
+}
+
+nav .nav-bar .siderbarOpen{
+    display: block;
+}
+
+nav.active .menu{
+    left: -0%;
+}
+
+nav.active .nav-bar .navLogo a{
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.menu .logo-toggle{
+    display: block;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-toggle .siderbarClose{
+    color: var(--text-color);
+    font-size: 2.4rem;
+    cursor: pointer;
+}
+
+.nav-bar .nav-links{
+    flex-direction: column;
+    padding-top: 30px;
+}
+
+.nav-links li a{
+    display: block;
+    margin-top: 20px;
+}
+
+.container{
+    grid-template-areas: 
+    "banner banner banner banner"
+    "title title title title"
+    "featuredProducts featuredProducts featuredProducts"
+    "TitleBrands TitleBrands TitleBrands TitleBrands"
+     ". brands brands ."
+    "advantage advantage advantage advantage"
+    "videos videos videos videos"
+    "footer footer footer footer";
+}
+
+/* Banner */
+
+#banner{
+    background-position: left;
+    background-size:cover;
+    grid-area: banner;
+    min-height: 240px;
+}
+
+.content-banner{
+    max-width: 55rem;
+    padding: 8rem 0;
+}
+
+.content-banner p{
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.content-banner h2{
+    font-size: 1.8rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.content-banner a{
+    margin-top: 1rem;
+    color: var(--text-color);
+    padding: 1rem 2rem;
+}
+
+
+/* Contáctanos */
+
+
+form{
+  padding: 10px 15px;
+  width: 290px;
+}
+
+form h2{
+  font-size: 25px;
+}
+
+form label{
+  margin-bottom: 10px;
+}
+
+form input, textarea{
+  padding: 8px 10px;
+  border-radius: 25px;
+  margin-bottom: 10px;
+}
+
+form .form-txt{
+  margin-bottom: 12px;
+}
+
+.btn{
+  font-size: 14px;
+}
+
+/* About */
+
+#about{
+
+    grid-template-areas: 
+    "about-img about-img about-img about-img"
+    "about-Content about-Content about-Content about-Content";
+    gap: 0.2rem;
+    align-items: start;
+    justify-items: center;
+    justify-content: center;
+}
+
+
+#videos{
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+
+#advantage div:nth-child(2){
+    display: none;
+}
